@@ -7,4 +7,6 @@ While some tags do not exist in older versions, the syntax highlighting should s
 ## Installation
 After installing, you may need to restart your editor to ensure the snippets are loaded properly.
 
+
+## Getting Started
 View all the currently available [snippets](https://github.com/mindpixel-labs/atom-expressionengine/wiki/Snippets).
