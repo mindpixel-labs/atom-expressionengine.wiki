@@ -1,6 +1,6 @@
 ## Welcome to the atom-expressionengine wiki!
 
-This package is to help ExpressionEngine developers work faster without having to type some of the various tags. 
+This package is to help ExpressionEngine developers work faster without having to type some of the various tags while providing nice syntax highlighting.
 
 While some tags do not exist in older versions, the syntax highlighting should still work in ExpressionEngine 2.x for standards like the **exp:channel:entries** tag etc.
 
