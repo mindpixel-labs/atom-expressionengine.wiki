@@ -8,8 +8,57 @@ Cursors will be positioned appropriately for added convenience.
     {variable}
     {/variable}
 
-## path
+## Global Variables
+
+### path
     {path='...'}
+
+### encode
+    {encode='...'}
+
+### site_url
+    {site_url}
+
+### redirect
+    {redirect="..."}
+
+### route
+    {route=""}
+
+### paginate
+    {paginate}
+      {pagination_links}
+    {/paginate}
+
+### paginate-pair
+    {paginate}
+      {pagination_links}
+        <ul>
+          {first_page}
+            <li><a href="{pagination_url}" class="page-first">First Page</a></li>
+          {/first_page}
+
+          {previous_page}
+            <li><a href="{pagination_url}" class="page-previous">Previous Page</a></li>
+          {/previous_page}
+
+          {page}
+            <li><a href="{pagination_url}" class="page-{pagination_page_number} {if current_page}active{/if}">{pagination_page_number}</a></li>
+          {/page}
+
+          {next_page}
+            <li><a href="{pagination_url}" class="page-next">Next Page</a></li>
+          {/next_page}
+
+          {last_page}
+            <li><a href="{pagination_url}" class="page-last">Last Page</a></li>
+          {/last_page}
+        </ul>
+      {/pagination_links}
+    {/paginate}
+
+### embed
+    {embed="..."}
 
 **Note:** The path variable uses single quotes inside the brackets to avoid affecting the a parse order, as this will typically be placed inside an anchor tag href attribute surrounded by double quotes.
 
@@ -46,8 +95,3 @@ Cursors will be positioned appropriately for added convenience.
 
 ### layout-var
     {layout:}
-
-## Embed Tag
-
-### embed
-    {embed="..."}
