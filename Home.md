@@ -4,4 +4,7 @@ This package is to help ExpressionEngine developers work faster without having t
 
 While some tags do not exist in older versions, the syntax highlighting should still work in ExpressionEngine 2.x for standards like the **exp:channel:entries** tag etc.
 
+## Installation
+After installing, you may need to restart your editor to ensure the snippets are loaded properly.
+
 View all the currently available [snippets](https://github.com/mindpixel-labs/atom-expressionengine/wiki/Snippets).
