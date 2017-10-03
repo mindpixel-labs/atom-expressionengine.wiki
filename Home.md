@@ -1,4 +1,5 @@
 ## Welcome to the atom-expressionengine wiki!
+![](https://snag.gy/lexnU9.jpg)
 
 This package is to help ExpressionEngine developers work faster without having to type some of the various tags. 
 
