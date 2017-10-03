@@ -1,4 +1,4 @@
-Welcome to the atom-expressionengine wiki!
+##Welcome to the atom-expressionengine wiki!
 
 This package is to help ExpressionEngine developers work faster without having to type some of the various tags. While some tags aren't in older versions, the syntax highlighting should still work in ExpressionEngine 2.x for standards like the channel entries tag etc.
 
