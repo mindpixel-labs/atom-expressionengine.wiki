@@ -2,6 +2,8 @@ All snippets will correspond to the shortest prefix possible for easier memoriza
 
 Due to Atom's advanced fuzzy search, you won't even have to finish typing the full snippet prefix, just a few characters that match will typically be enough to display the snippet/suggested results menu and then you can just select and hit enter to autocomplete.
 
+![](https://media.giphy.com/media/3ov9jNzlhauq0P4etO/giphy.gif)
+
 Cursors will be positioned appropriately for added convenience.
 
 ## Snippets inside attributes/quotes
