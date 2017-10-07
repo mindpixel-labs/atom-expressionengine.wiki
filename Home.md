@@ -9,6 +9,5 @@ We also recommend the [set-syntax](https://atom.io/packages/set-syntax) package 
 ## Installation
 After installing, you may need to restart your editor to ensure the snippets are loaded properly.
 
-
 ## Getting Started
 View all the currently available [snippets](https://github.com/mindpixel-labs/atom-expressionengine/wiki/Snippets).
