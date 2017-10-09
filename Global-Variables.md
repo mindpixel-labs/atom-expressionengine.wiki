@@ -21,10 +21,5 @@
 ### route
     {route=""}
 
-### paginate
-    {paginate}
-      {pagination_links}
-    {/paginate}
-
 ### embed
     {embed="..."}
