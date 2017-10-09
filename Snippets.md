@@ -9,7 +9,7 @@ Cursors will be positioned appropriately for added convenience.
 ## Snippets inside attributes/quotes
 When trying to run a snippet inside of an html attribute or quotes, the auto-complete package in Atom runs a bit differently. You will have to hit tab to complete the snippet instead of hitting enter from the suggested results menu.
 
-## Available Snippets
+## Available snippets
 * [Channel Entries](https://github.com/mindpixel-labs/atom-expressionengine/wiki)
 
 * [Conditionals](https://github.com/mindpixel-labs/atom-expressionengine/wiki/Channel-Entries)
