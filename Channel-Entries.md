@@ -1,5 +1,6 @@
-### Snippet Name
+### exp
 ```
-exp
+{exp:channel:entries channel=""}
+  
+{/exp:channel:entries}
 ```
-![](https://media.giphy.com/media/l378qIbyOhO2QiDgk/giphy.gif)
