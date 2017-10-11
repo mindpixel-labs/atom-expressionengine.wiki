@@ -10,9 +10,9 @@ Cursors will be positioned appropriately for added convenience.
 When trying to run a snippet inside of an html attribute or quotes, the auto-complete package in Atom runs a bit differently. You will have to hit tab to complete the snippet instead of hitting enter from the suggested results menu.
 
 ## Available snippets
-* [Channel Entries](https://github.com/mindpixel-labs/atom-expressionengine/wiki)
+* [Channel Entries](https://github.com/mindpixel-labs/atom-expressionengine/wiki/Channel-Entries)
 
-* [Conditionals](https://github.com/mindpixel-labs/atom-expressionengine/wiki/Channel-Entries)
+* [Conditionals](https://github.com/mindpixel-labs/atom-expressionengine/wiki/Conditionals)
 
 * [Global Variables](https://github.com/mindpixel-labs/atom-expressionengine/wiki/Global-Variables)
 
