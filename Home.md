@@ -17,4 +17,4 @@ View all the currently available [snippets](https://github.com/mindpixel-labs/at
 - In version 2.0.0 of this package, variables that can be used as a parameter or condition will not be automatically wrapped in curly braces. This will make the autocompletions and snippets more flexible and ultimately useful for developers. Atom will autocomplete curly braces after you have typed the first opening one and then inside you will have the autocompletions available.
 
 #### Example
-The keyword **entry_id** can be used as a parameter for the channel entries tag or as a variable. If we wrapped it in curly braces then the autocompletion would not be compatible with the channel entries tag.
+The keyword **entry_id** can be used as a parameter for the channel entries tag or as a variable. If we wrapped it in curly braces then the autocompletion would not be compatible with the channel entries tag. However, the path variable **{path=''}** can only be used in one way so the autocompletion will provide the full syntax.
