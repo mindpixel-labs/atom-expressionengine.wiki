@@ -1,4 +1,4 @@
-### exp
+### entries
 ```
 {exp:channel:entries channel=""}
   
