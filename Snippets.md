@@ -19,3 +19,7 @@ When trying to run a snippet inside of an html attribute or quotes, the auto-com
 * [Layout](https://github.com/mindpixel-labs/atom-expressionengine/wiki/Layout)
 
 * [Paginatin](https://github.com/mindpixel-labs/atom-expressionengine/wiki/Pagination)
+
+## Future notes
+### v2.0.0
+- In version 2.0.0 of this package, variables that can be used as a parameter or condition will not be automatically wrapped in curly braces. This will make the autocompletions and snippets more flexible and ultimately useful for developers. Atom will autocomplete curly braces after you have typed the first opening one and then inside you will have the autocompletions if needed for certain variables.
