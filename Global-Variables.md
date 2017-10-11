@@ -23,5 +23,12 @@
 
 ### embed
     {embed="..."}
+
 ### title
     {title}
+
+### url_title
+    {url_title}
+
+### page_url
+    {page_url}
