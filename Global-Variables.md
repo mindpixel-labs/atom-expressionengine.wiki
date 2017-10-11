@@ -23,3 +23,5 @@
 
 ### embed
     {embed="..."}
+### title
+    {title}
